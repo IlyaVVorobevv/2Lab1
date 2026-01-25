@@ -9,16 +9,17 @@ private:
     string firstName;
     string lastName;
     string direction;
-    int course;
     int group;
+protected:
+    int course;
     int variant;
 public:
     Student() {                         // Конструктор по умолчанию
-        firstName = "Илья";
-        lastName = "Воробьев";
+        firstName = "Иван";
+        lastName = "Иванов";
         direction = "ПМИ";
         course = 1;
-        group = 5;
+        group = 1;
         variant = 1;
     }
 
@@ -94,7 +95,7 @@ int main()
     student1.print();
     cout << endl;
 
-    Student student2("Иван", "Иванов", "ФИИТ", 2, 3, 10);
+    Student student2("Илья", "Воробьев", "ИИАД", 1, 2, 5);
     student2.print();
     cout << endl;
 
@@ -117,4 +118,5 @@ int main()
 
 
     return 0;
+
 }
